@@ -60,6 +60,8 @@ p {
 img {
     width: 200px;
     height: 300px;
+    border-radius: 25px;
+    margin-bottom: 10px;
 }
 footer {
     position: fixed;
