@@ -3,3 +3,10 @@ header {
     font-size: 22px;
     text-align:center;
 }
+/* make this inside a header-->
+
+p {
+    font-family:Arial;
+    color:darkgray;
+}
+*/
